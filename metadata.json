@@ -1,0 +1,9 @@
+{
+  "name": " Zapcart",
+  "description": "Next-gen AI-powered e-commerce platform featuring smart search, real-time personalization, creative studios for image/video generation, and voice-assisted shopping.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
